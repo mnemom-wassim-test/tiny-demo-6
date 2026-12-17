@@ -1,0 +1,9 @@
+{
+  "name": "tiny-demo",
+  "version": "0.1.0",
+  "description": "A tiny string-helpers library, used to demo Mnemom contracted agents.",
+  "type": "module",
+  "main": "src/index.js",
+  "scripts": { "test": "node --test" },
+  "license": "MIT"
+}
